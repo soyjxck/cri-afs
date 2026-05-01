@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "cri-afs"
+version = "0.1.0"
+description = "Reader/writer for the CRI AFS archive format used in PS2/Dreamcast/GameCube games"
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [{name = "soyjxck"}]
+keywords = ["cri", "afs", "ps2", "dreamcast", "gamecube", "archive", "rom-hacking"]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Topic :: System :: Archiving",
+    "Programming Language :: Python :: 3",
+]
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0"]
+
+[project.scripts]
+cri-afs = "cri_afs.__main__:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
