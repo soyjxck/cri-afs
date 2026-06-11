@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "cri-afs"
-version = "0.1.0"
+version = "0.1.1"
 description = "Reader/writer for the CRI AFS archive format used in PS2/Dreamcast/GameCube games"
 readme = "README.md"
 license = "MIT"
