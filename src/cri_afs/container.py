@@ -18,6 +18,7 @@ Sub-files are 0x800-byte (CD sector) aligned. Common sub-file types:
 from __future__ import annotations
 
 import struct
+from collections.abc import Sequence
 from dataclasses import dataclass
 from pathlib import Path
 from typing import BinaryIO
@@ -140,7 +141,7 @@ def _pad_to(buf: bytearray, alignment: int = SECTOR) -> None:
 
 
 def write_afs(out_path: str | Path,
-              entries: list[tuple[str | bytes, bytes]],
+              entries: Sequence[tuple[str | bytes, bytes]],
               toc_metadata: bytes | None = None) -> Path:
     """Write a CRI AFS archive.
 

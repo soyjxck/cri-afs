@@ -25,3 +25,6 @@ cri-afs = "cri_afs.__main__:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.package-data]
+cri_afs = ["py.typed"]
